@@ -81,7 +81,7 @@ Demonstrar na prática como:
 ## 👨‍💻 Autor
 
 Kauã Gomes  
-Estudante de Banco de Dados e Desenvolvedor Java
+Estudante de Sistemas de Informação e Desenvolvedor Java
 
 ---
 
